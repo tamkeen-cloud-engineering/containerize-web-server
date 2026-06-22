@@ -59,8 +59,9 @@ The server starts on `http://localhost:5050`.
 Replace `<your-dockerhub-username>` with your DockerHub username.
 
 ```bash
-docker buildx build --platform linux/amd64,linux/arm64 \
-  -t <your-dockerhub-username>/my-first-web-server:latest .
+docker buildx build \
+  --platform linux/amd64,linux/arm64 \
+  --tag my-username/my-multi-arch-image:v1 \
+  --push .
 ```
-
 
